@@ -16,7 +16,7 @@
     .skills { display:flex; }
     .skills ul { flex:1; }
     .exp { font-size:14px; line-height:1.9; padding-left:130px; }
-    .langs { display:flex; font-size:14px; }
+    .langs { font-size:14px; }
     .langs span { flex:1; }
     .hl { font-weight:700; color:#1e1d1d; }
     .hk { font-weight:900; color:#1e1d1d; }
